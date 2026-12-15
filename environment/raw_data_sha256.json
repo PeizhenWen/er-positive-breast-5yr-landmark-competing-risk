@@ -1,0 +1,54 @@
+{
+  "manifest_files": [
+    {
+      "relative_path": "primary/scanb_staaf2022_clinical_MOESM2_ESM.xlsx",
+      "bytes": 5253636,
+      "sha256": "edf9947cbe6ff27ff058232792ddfa34b21e2e927f51d732638de379344ee419",
+      "verified": true
+    },
+    {
+      "relative_path": "primary/mendeley_yzxtxn4nmd_v4_metadata.json",
+      "bytes": 4070,
+      "sha256": "84ba2c39d8c656340b5a9210297ddb127e57b4cbd87710e14ad010d7a8a69b68",
+      "verified": true
+    },
+    {
+      "relative_path": "validation/brca_metabric_clinical_patient.tsv",
+      "bytes": 408387,
+      "sha256": "2a6bbadc6e4b2b07c0505559d438da959fc5c9aba55c7194abc394e2d6454995",
+      "verified": true
+    },
+    {
+      "relative_path": "validation/brca_metabric_clinical_sample.tsv",
+      "bytes": 299020,
+      "sha256": "9a2291e065e2a0a5337b4eaeb09836e70b1bc3e1ed17714a013b53515697e6dc",
+      "verified": true
+    },
+    {
+      "relative_path": "validation/brca_tcga_pan_can_atlas_2018_clinical_patient.tsv",
+      "bytes": 341851,
+      "sha256": "13c939025794ce21905ccb3409865fa08506b2283b432f8e3a3022f60a4c7682",
+      "verified": true
+    },
+    {
+      "relative_path": "validation/brca_tcga_pan_can_atlas_2018_clinical_sample.tsv",
+      "bytes": 204137,
+      "sha256": "e96e6e4895a6ddcdb31d508a9e8f5676ca78ce396d2f82cd111a286a17e75ca6",
+      "verified": true
+    },
+    {
+      "relative_path": "validation/GSE20685_clinical_metadata_327.csv",
+      "bytes": 28417,
+      "sha256": "9ab2cc11448ea68eddd200040ef32f295e5d2ad2433750478ef01ae0d8cd7f61",
+      "verified": true
+    }
+  ],
+  "auxiliary_files": [
+    {
+      "relative_path": "validation/who_gho_female_lifetables_2019_2023.json",
+      "bytes": 394559,
+      "sha256": "579fab7b6858f4de6bfc41fee0afa22de6e2bb313e3ac51459021add4d3076a4",
+      "source": "WHO Global Health Observatory OData API LIFE_0000000030 (nqx, Female, 2019-2023)"
+    }
+  ]
+}
