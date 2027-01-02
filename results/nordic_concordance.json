@@ -1,0 +1,45 @@
+{
+  "ABiM_100": {
+    "n_total": 100,
+    "n_er_pos": 81,
+    "n_er_pos_her2_neg": 69,
+    "ror_pearson_r": 0.7759,
+    "ror_spearman_rho": 0.7606,
+    "ror_spearman_rho_er_her2n": 0.8052,
+    "ror_bland_altman_bias": 8.52,
+    "ror_bland_altman_sd": 19.83,
+    "ror_3class_accuracy": 0.8367,
+    "ror_3class_weighted_kappa": 0.7781,
+    "ror_binary_accuracy": 0.8878,
+    "ror_binary_kappa": 0.7606,
+    "pam50_subtype_accuracy": 0.8,
+    "pam50_subtype_kappa": 0.7166
+  },
+  "OSLO2EMIT0_103": {
+    "n_total": 103,
+    "n_er_pos": 85,
+    "n_er_pos_her2_neg": 80,
+    "ror_pearson_r": 0.8047,
+    "ror_spearman_rho": 0.7984,
+    "ror_spearman_rho_er_her2n": 0.792,
+    "ror_bland_altman_bias": 6.05,
+    "ror_bland_altman_sd": 21.15,
+    "ror_3class_accuracy": 0.6796,
+    "ror_3class_weighted_kappa": 0.7005,
+    "ror_binary_accuracy": 0.8155,
+    "ror_binary_kappa": 0.6351,
+    "pam50_subtype_accuracy": 0.8252,
+    "pam50_subtype_kappa": 0.7303
+  },
+  "ABiM_405": {
+    "n_total": 405,
+    "n_er_pos_consensus": 315,
+    "er_agreement": 0.9654,
+    "er_kappa": 0.9038,
+    "pr_agreement": 0.8395,
+    "pr_kappa": 0.6656,
+    "her2_agreement": 0.8815,
+    "her2_kappa": 0.6927,
+    "nhg_agreement": 0.6469
+  }
+}

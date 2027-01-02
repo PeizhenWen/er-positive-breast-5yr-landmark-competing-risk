@@ -1,0 +1,75 @@
+{
+  "generated_from": "results/master_results.json",
+  "rounding_rule": "Single-pass ROUND_HALF_UP directly from unrounded floats",
+  "cohorts": {
+    "screened_profiles": 13734,
+    "unique_patients_screened": 12396,
+    "repository_screened_longitudinal": 10580,
+    "eligible_baseline_m0_er_luminal": 6014,
+    "eligible_baseline_m0_incl_all_gse": 6123,
+    "landmark_total": 4068,
+    "scanb_n": 2764,
+    "metabric_n": 1011,
+    "tcga_n": 133,
+    "gse20685_luminal_n": 160,
+    "gse20685_all_m0_n": 240,
+    "scanb_complete_case_n": 2413,
+    "scanb_cts5_evaluable_n": 2653,
+    "metabric_complete_case_n": 927,
+    "scanb_supported_eligible_n": 2126
+  },
+  "headline_cif_pct": {
+    "scanb_5y_rfi_overall": [
+      7.2,
+      8.6
+    ],
+    "scanb_5y_rfi_gt75": [
+      7.9,
+      36.8,
+      4.65
+    ],
+    "scanb_5y_drfi_gt75": [
+      7.1,
+      36.9,
+      5.22
+    ],
+    "metabric_10y_overall": [
+      26.0,
+      23.9
+    ],
+    "metabric_10y_gt75": [
+      22.3,
+      56.7,
+      2.55
+    ],
+    "metabric_10y_gt75_km_bias_pp_rel": [
+      7.2,
+      32.3
+    ]
+  },
+  "models_rounded": {
+    "scanb_oof_cts5cr_c": 0.671,
+    "scanb_oof_cts5cr_wolbers": 0.669,
+    "scanb_oof_cts5cr_brier": 0.045,
+    "scanb_oof_cts5cr_slope": 0.9,
+    "scanb_oof_cts5cr_c2": 0.805,
+    "scanb_oof_parsim4_c": 0.657,
+    "scanb_oof_parsim4_brier": 0.0456,
+    "scanb_oof_parsim4_slope": 0.85,
+    "scanb_oof_legacy8_c": 0.588,
+    "scanb_cts5_cont_c": 0.678,
+    "ext_dir1_cts5cr_c": 0.626,
+    "ext_dir1_cts5cr_oe1": 2.19,
+    "ext_dir1_cts5cr_oe2": 1.35,
+    "ext_dir1_cts5cr_c2": 0.751,
+    "ext_dir1_cts5cr_recal_oe": 1.01,
+    "ext_dir1_parsim4_c": 0.592,
+    "ext_dir1_parsim4_oe1": 2.23,
+    "ext_dir1_parsim4_slope5": 1.02,
+    "ext_dir1_parsim4_slope10": 1.0,
+    "ext_dir2_cts5cr_rfi_oe1": 0.48,
+    "ext_dir2_cts5cr_drfi_oe1": 0.35,
+    "ext_dir2_cts5cr_oe2": 0.79,
+    "ext_dir2_cts5cr_recal_rfi_oe": 1.01
+  }
+}

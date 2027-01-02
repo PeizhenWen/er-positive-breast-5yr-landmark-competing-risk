@@ -1,0 +1,6 @@
+# Core Python packages required to run the reproducible analysis scripts
+matplotlib==3.10.8
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+scipy==1.15.2

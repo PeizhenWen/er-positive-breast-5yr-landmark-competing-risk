@@ -1,0 +1,90 @@
+{
+  ".gitignore": {
+    "bytes": 59,
+    "sha256": "4553b7c45a8645d33667d9db5d4c980c208dce51e370f862e9a3b2bea9fb714c"
+  },
+  "LICENSE": {
+    "bytes": 1074,
+    "sha256": "17aaa8cdbacd6fa824b47eaec5bf10b305eee48d8e9b158444809891d0075e02"
+  },
+  "README.md": {
+    "bytes": 3972,
+    "sha256": "b512315279599fed16640318672d78ba957d5f320277d81d6a1c40a8c215203e"
+  },
+  "code/01_prepare_cohorts.py": {
+    "bytes": 35834,
+    "sha256": "2e09221d88b5c8c0d17c86b019a01a1bf7ddccecd2923eac1fa11a64c0f08d33"
+  },
+  "code/05_csh_validation_analysis.py": {
+    "bytes": 78868,
+    "sha256": "034de8fbfa24468a15ef38d65b7e37cebf731ab0d7a53edad810dc8c80f1f3f1"
+  },
+  "code/06_parsimonious_competing_risk_rebuild.py": {
+    "bytes": 87053,
+    "sha256": "56eb37a51852c8493d67cf8b1bca8c5dfddcced3e2234e938917431a3ea9ac5b"
+  },
+  "code/07_r_independent_verification.R": {
+    "bytes": 13802,
+    "sha256": "7c29a4be36a22b3223efafe2038220a40ddf7e170e924e183daa909ce8123f75"
+  },
+  "code/08_generate_figures.py": {
+    "bytes": 38016,
+    "sha256": "8b56e8ec8106fb1e0ae0c7ab3dee74187a56599e89a8feaf4ba57e35cbd0d555"
+  },
+  "environment/python_environment.txt": {
+    "bytes": 7990,
+    "sha256": "34658106f54e13b8d37e947781518d9b4611903406b480aa6fde9bd21265869a"
+  },
+  "environment/r_session_info.txt": {
+    "bytes": 735,
+    "sha256": "2c5356c9d1aaaf730d3d96d79fd28993c7886954dcb016d6fd36d4a2edf9e25b"
+  },
+  "results/age_cif_curves.csv": {
+    "bytes": 20644,
+    "sha256": "1ec749320d0d966acecb791ab173c9d74fb14c7feccd07781f46fe504cdc00b2"
+  },
+  "results/age_spline_hr.csv": {
+    "bytes": 2197,
+    "sha256": "04af5408480e96a136b5ecc4947a99246a27b31b4eaef7ca16fa51f1380a9500"
+  },
+  "results/cohort_prep_summary.json": {
+    "bytes": 3603,
+    "sha256": "6850bff84189e88fb1a20f06a6ae0e18a93bbfa56a78804016c7c4f0885c6c72"
+  },
+  "results/dca_metabric_10y_all.csv": {
+    "bytes": 3106,
+    "sha256": "1ecb58267babedf7dbf5227451c3d666e54b3ba9090ce206d3cf3b7fd5e19c25"
+  },
+  "results/dca_metabric_10y_gt65.csv": {
+    "bytes": 3113,
+    "sha256": "aa5f2cc512e787b7ba7daab53fb05fffb420cf0ffdcf99c2412f878f19a71fe3"
+  },
+  "results/dca_scanb_5y.csv": {
+    "bytes": 2037,
+    "sha256": "d7cf7b994bb5b0c8e6ebdaff5e25c7b9a9b4f8263f7caff31a30d5845d2f12d6"
+  },
+  "results/master_results.json": {
+    "bytes": 154144,
+    "sha256": "b2ecaa11781c20df8f240ff4e59753c204b656d29cdf02b19f727be4cf045938"
+  },
+  "results/nordic_concordance.json": {
+    "bytes": 1216,
+    "sha256": "526478884e62419369b771de68d5ed7827feeaf45b1b4a8235718a4225d53386"
+  },
+  "results/r_independent_verification.json": {
+    "bytes": 15973,
+    "sha256": "785f0e84060f509058d57b0c613ff65a1f3dc4e4d4384ddd5fc54b7b703e7a0f"
+  },
+  "results/stats_ledger.json": {
+    "bytes": 1925,
+    "sha256": "b9539d0055c0d10d08ae872674d316c0419f9d9e020d69e8655366f4c4da21ea"
+  },
+  "results/who_2023_lifetable_summary.json": {
+    "bytes": 17258,
+    "sha256": "ccf0ca87beeff0f06b50e45be693423d1e253f707a82b9446f8a237cb59feb16"
+  },
+  "results/who_2023_lifetable_transport.csv": {
+    "bytes": 86288,
+    "sha256": "8173aef1d96ca02ed899d79e63a96d1f527590a35d94f1ecbf442f9d6c76da22"
+  }
+}

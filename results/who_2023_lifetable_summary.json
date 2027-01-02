@@ -1,0 +1,647 @@
+{
+  "total_patients_screened_all_profiles": 13734,
+  "who_2023_lifetable_transport": {
+    "stage_empirical_hazards": {
+      "N0": {
+        "label": "N0 (Node-Negative)",
+        "scanb_km_5to10y": 0.0679,
+        "annual_cs_hazard": 0.014063
+      },
+      "N1_1to3": {
+        "label": "N1 (1-3 Positive Nodes)",
+        "scanb_km_5to10y": 0.0727,
+        "annual_cs_hazard": 0.015096
+      },
+      "N2plus_4plus": {
+        "label": "N2+ (>=4 Positive Nodes)",
+        "scanb_km_5to10y": 0.1359,
+        "annual_cs_hazard": 0.029213
+      },
+      "GSE20685_Luminal": {
+        "label": "East Asian GSE20685 Luminal IV-VI",
+        "scanb_km_5to10y": 0.0979,
+        "annual_cs_hazard": 0.020606
+      }
+    },
+    "countries": {
+      "JPN": {
+        "country": "Japan",
+        "who_2023_5qx": {
+          "40-44": 0.0034,
+          "45-49": 0.0052,
+          "50-54": 0.0084,
+          "55-59": 0.0119,
+          "60-64": 0.0172,
+          "65-69": 0.0262,
+          "70-74": 0.0451,
+          "75-79": 0.0715,
+          "80-84": 0.1348
+        },
+        "who_2019_5qx": {
+          "40-44": 0.0033,
+          "45-49": 0.0053,
+          "50-54": 0.0083,
+          "55-59": 0.0119,
+          "60-64": 0.017,
+          "65-69": 0.027,
+          "70-74": 0.0388,
+          "75-79": 0.071,
+          "80-84": 0.1396
+        },
+        "inversion_age_5to10y": {
+          "N0": 69.3,
+          "N1_1to3": 70.1,
+          "N2plus_4plus": 75.1,
+          "GSE20685_Luminal": 72.2
+        },
+        "inversion_age_5to15y": {
+          "N0": 66.2,
+          "N1_1to3": 66.8,
+          "N2plus_4plus": 72.7,
+          "GSE20685_Luminal": 69.7
+        },
+        "inversion_age_5to10y_2019": {
+          "N0": 69.5,
+          "N1_1to3": 70.1,
+          "N2plus_4plus": 74.8,
+          "GSE20685_Luminal": 72.0
+        },
+        "at_age70_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0655,
+            "cif_comp": 0.0691,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 3.7,
+            "inv_ratio": 1.06
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0701,
+            "cif_comp": 0.0689,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 3.7,
+            "inv_ratio": 0.98
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1311,
+            "cif_comp": 0.0666,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 3.7,
+            "inv_ratio": 0.51
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0944,
+            "cif_comp": 0.068,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 3.7,
+            "inv_ratio": 0.72
+          }
+        },
+        "at_age75_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0633,
+            "cif_comp": 0.1303,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 7.3,
+            "inv_ratio": 2.06
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0677,
+            "cif_comp": 0.13,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 7.3,
+            "inv_ratio": 1.92
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1267,
+            "cif_comp": 0.1257,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 7.2,
+            "inv_ratio": 0.99
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0913,
+            "cif_comp": 0.1283,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 7.3,
+            "inv_ratio": 1.41
+          }
+        }
+      },
+      "SWE": {
+        "country": "Sweden",
+        "who_2023_5qx": {
+          "40-44": 0.0031,
+          "45-49": 0.0048,
+          "50-54": 0.0085,
+          "55-59": 0.0137,
+          "60-64": 0.0217,
+          "65-69": 0.0389,
+          "70-74": 0.063,
+          "75-79": 0.1122,
+          "80-84": 0.1943
+        },
+        "who_2019_5qx": {
+          "40-44": 0.0035,
+          "45-49": 0.0051,
+          "50-54": 0.0085,
+          "55-59": 0.0141,
+          "60-64": 0.0243,
+          "65-69": 0.0382,
+          "70-74": 0.0655,
+          "75-79": 0.1088,
+          "80-84": 0.201
+        },
+        "inversion_age_5to10y": {
+          "N0": 65.5,
+          "N1_1to3": 66.0,
+          "N2plus_4plus": 71.5,
+          "GSE20685_Luminal": 68.6
+        },
+        "inversion_age_5to15y": {
+          "N0": 62.5,
+          "N1_1to3": 63.2,
+          "N2plus_4plus": 69.1,
+          "GSE20685_Luminal": 66.0
+        },
+        "inversion_age_5to10y_2019": {
+          "N0": 65.3,
+          "N1_1to3": 65.9,
+          "N2plus_4plus": 71.6,
+          "GSE20685_Luminal": 68.8
+        },
+        "at_age70_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0641,
+            "cif_comp": 0.1084,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 6.0,
+            "inv_ratio": 1.69
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0686,
+            "cif_comp": 0.1082,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 6.0,
+            "inv_ratio": 1.58
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1283,
+            "cif_comp": 0.1045,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 5.9,
+            "inv_ratio": 0.81
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0924,
+            "cif_comp": 0.1067,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 6.0,
+            "inv_ratio": 1.16
+          }
+        },
+        "at_age75_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0611,
+            "cif_comp": 0.1879,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 11.1,
+            "inv_ratio": 3.07
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0655,
+            "cif_comp": 0.1874,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 11.0,
+            "inv_ratio": 2.86
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1225,
+            "cif_comp": 0.1813,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 10.9,
+            "inv_ratio": 1.48
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0882,
+            "cif_comp": 0.185,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 11.0,
+            "inv_ratio": 2.1
+          }
+        }
+      },
+      "CAN": {
+        "country": "Canada",
+        "who_2023_5qx": {
+          "40-44": 0.0054,
+          "45-49": 0.0077,
+          "50-54": 0.0114,
+          "55-59": 0.0176,
+          "60-64": 0.0277,
+          "65-69": 0.0433,
+          "70-74": 0.067,
+          "75-79": 0.1116,
+          "80-84": 0.188
+        },
+        "who_2019_5qx": {
+          "40-44": 0.0045,
+          "45-49": 0.0069,
+          "50-54": 0.0111,
+          "55-59": 0.0173,
+          "60-64": 0.0266,
+          "65-69": 0.0413,
+          "70-74": 0.0661,
+          "75-79": 0.1089,
+          "80-84": 0.188
+        },
+        "inversion_age_5to10y": {
+          "N0": 65.1,
+          "N1_1to3": 65.7,
+          "N2plus_4plus": 71.7,
+          "GSE20685_Luminal": 68.5
+        },
+        "inversion_age_5to15y": {
+          "N0": 62.1,
+          "N1_1to3": 62.8,
+          "N2plus_4plus": 69.3,
+          "GSE20685_Luminal": 65.9
+        },
+        "inversion_age_5to10y_2019": {
+          "N0": 65.2,
+          "N1_1to3": 65.8,
+          "N2plus_4plus": 71.8,
+          "GSE20685_Luminal": 68.8
+        },
+        "at_age70_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0641,
+            "cif_comp": 0.1079,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 6.0,
+            "inv_ratio": 1.68
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0686,
+            "cif_comp": 0.1076,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 6.0,
+            "inv_ratio": 1.57
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1283,
+            "cif_comp": 0.104,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 5.9,
+            "inv_ratio": 0.81
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0924,
+            "cif_comp": 0.1062,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 5.9,
+            "inv_ratio": 1.15
+          }
+        },
+        "at_age75_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0614,
+            "cif_comp": 0.1818,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 10.6,
+            "inv_ratio": 2.96
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0657,
+            "cif_comp": 0.1813,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 10.6,
+            "inv_ratio": 2.76
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.123,
+            "cif_comp": 0.1754,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 10.5,
+            "inv_ratio": 1.43
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0885,
+            "cif_comp": 0.179,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 10.6,
+            "inv_ratio": 2.02
+          }
+        }
+      },
+      "GBR": {
+        "country": "United Kingdom",
+        "who_2023_5qx": {
+          "40-44": 0.0058,
+          "45-49": 0.0089,
+          "50-54": 0.0133,
+          "55-59": 0.02,
+          "60-64": 0.0304,
+          "65-69": 0.0483,
+          "70-74": 0.0759,
+          "75-79": 0.1248,
+          "80-84": 0.2263
+        },
+        "who_2019_5qx": {
+          "40-44": 0.0055,
+          "45-49": 0.0085,
+          "50-54": 0.0125,
+          "55-59": 0.0189,
+          "60-64": 0.0297,
+          "65-69": 0.0455,
+          "70-74": 0.0726,
+          "75-79": 0.1247,
+          "80-84": 0.2194
+        },
+        "inversion_age_5to10y": {
+          "N0": 63.6,
+          "N1_1to3": 64.4,
+          "N2plus_4plus": 70.6,
+          "GSE20685_Luminal": 67.3
+        },
+        "inversion_age_5to15y": {
+          "N0": 60.9,
+          "N1_1to3": 61.6,
+          "N2plus_4plus": 67.8,
+          "GSE20685_Luminal": 65.0
+        },
+        "inversion_age_5to10y_2019": {
+          "N0": 64.2,
+          "N1_1to3": 65.0,
+          "N2plus_4plus": 70.6,
+          "GSE20685_Luminal": 67.5
+        },
+        "at_age70_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0636,
+            "cif_comp": 0.1206,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 6.7,
+            "inv_ratio": 1.9
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0681,
+            "cif_comp": 0.1203,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 6.7,
+            "inv_ratio": 1.77
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1274,
+            "cif_comp": 0.1163,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 6.6,
+            "inv_ratio": 0.91
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0918,
+            "cif_comp": 0.1188,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 6.7,
+            "inv_ratio": 1.29
+          }
+        },
+        "at_age75_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.06,
+            "cif_comp": 0.2189,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 13.2,
+            "inv_ratio": 3.65
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0642,
+            "cif_comp": 0.2183,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 13.2,
+            "inv_ratio": 3.4
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1202,
+            "cif_comp": 0.2112,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 13.0,
+            "inv_ratio": 1.76
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0865,
+            "cif_comp": 0.2155,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 13.1,
+            "inv_ratio": 2.49
+          }
+        }
+      },
+      "USA": {
+        "country": "United States",
+        "who_2023_5qx": {
+          "40-44": 0.0091,
+          "45-49": 0.0121,
+          "50-54": 0.0179,
+          "55-59": 0.0267,
+          "60-64": 0.0404,
+          "65-69": 0.0575,
+          "70-74": 0.0861,
+          "75-79": 0.1362,
+          "80-84": 0.2248
+        },
+        "who_2019_5qx": {
+          "40-44": 0.0078,
+          "45-49": 0.0118,
+          "50-54": 0.0176,
+          "55-59": 0.027,
+          "60-64": 0.0394,
+          "65-69": 0.0556,
+          "70-74": 0.0862,
+          "75-79": 0.1384,
+          "80-84": 0.2264
+        },
+        "inversion_age_5to10y": {
+          "N0": 61.9,
+          "N1_1to3": 62.7,
+          "N2plus_4plus": 70.0,
+          "GSE20685_Luminal": 66.2
+        },
+        "inversion_age_5to15y": {
+          "N0": 59.4,
+          "N1_1to3": 60.3,
+          "N2plus_4plus": 67.2,
+          "GSE20685_Luminal": 63.7
+        },
+        "inversion_age_5to10y_2019": {
+          "N0": 62.1,
+          "N1_1to3": 62.9,
+          "N2plus_4plus": 69.8,
+          "GSE20685_Luminal": 66.2
+        },
+        "at_age70_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0632,
+            "cif_comp": 0.1317,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 7.4,
+            "inv_ratio": 2.08
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0677,
+            "cif_comp": 0.1314,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 7.4,
+            "inv_ratio": 1.94
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1266,
+            "cif_comp": 0.127,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 7.3,
+            "inv_ratio": 1.0
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0912,
+            "cif_comp": 0.1296,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 7.4,
+            "inv_ratio": 1.42
+          }
+        },
+        "at_age75_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.06,
+            "cif_comp": 0.2174,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 13.1,
+            "inv_ratio": 3.62
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0643,
+            "cif_comp": 0.2169,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 13.1,
+            "inv_ratio": 3.37
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1203,
+            "cif_comp": 0.2098,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 12.9,
+            "inv_ratio": 1.74
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0866,
+            "cif_comp": 0.2141,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 13.0,
+            "inv_ratio": 2.47
+          }
+        }
+      },
+      "CHN": {
+        "country": "China",
+        "who_2023_5qx": {
+          "40-44": 0.0052,
+          "45-49": 0.0082,
+          "50-54": 0.0131,
+          "55-59": 0.0193,
+          "60-64": 0.0306,
+          "65-69": 0.053,
+          "70-74": 0.0964,
+          "75-79": 0.1612,
+          "80-84": 0.3053
+        },
+        "who_2019_5qx": {
+          "40-44": 0.0052,
+          "45-49": 0.0083,
+          "50-54": 0.0128,
+          "55-59": 0.0202,
+          "60-64": 0.0326,
+          "65-69": 0.053,
+          "70-74": 0.0895,
+          "75-79": 0.1549,
+          "80-84": 0.2611
+        },
+        "inversion_age_5to10y": {
+          "N0": 61.8,
+          "N1_1to3": 62.3,
+          "N2plus_4plus": 68.2,
+          "GSE20685_Luminal": 65.1
+        },
+        "inversion_age_5to15y": {
+          "N0": 59.2,
+          "N1_1to3": 59.9,
+          "N2plus_4plus": 65.6,
+          "GSE20685_Luminal": 62.5
+        },
+        "inversion_age_5to10y_2019": {
+          "N0": 62.1,
+          "N1_1to3": 62.8,
+          "N2plus_4plus": 68.7,
+          "GSE20685_Luminal": 65.7
+        },
+        "at_age70_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.0623,
+            "cif_comp": 0.1559,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 8.9,
+            "inv_ratio": 2.5
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0667,
+            "cif_comp": 0.1555,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 8.9,
+            "inv_ratio": 2.33
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1249,
+            "cif_comp": 0.1503,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 8.8,
+            "inv_ratio": 1.2
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0899,
+            "cif_comp": 0.1534,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 8.9,
+            "inv_ratio": 1.71
+          }
+        },
+        "at_age75_dx_5to10y": {
+          "N0": {
+            "cif_rec": 0.057,
+            "cif_comp": 0.2954,
+            "km_naive": 0.0679,
+            "rel_bias_pct": 19.1,
+            "inv_ratio": 5.18
+          },
+          "N1_1to3": {
+            "cif_rec": 0.0611,
+            "cif_comp": 0.2947,
+            "km_naive": 0.0727,
+            "rel_bias_pct": 19.0,
+            "inv_ratio": 4.83
+          },
+          "N2plus_4plus": {
+            "cif_rec": 0.1144,
+            "cif_comp": 0.2853,
+            "km_naive": 0.1359,
+            "rel_bias_pct": 18.8,
+            "inv_ratio": 2.49
+          },
+          "GSE20685_Luminal": {
+            "cif_rec": 0.0823,
+            "cif_comp": 0.291,
+            "km_naive": 0.0979,
+            "rel_bias_pct": 18.9,
+            "inv_ratio": 3.54
+          }
+        }
+      }
+    }
+  }
+}
